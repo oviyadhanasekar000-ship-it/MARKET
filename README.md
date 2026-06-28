@@ -164,7 +164,7 @@ Version: 2.0
 
 Current Completion:
 
-≈ 85%
+≈ 100%
 
 ---
 
