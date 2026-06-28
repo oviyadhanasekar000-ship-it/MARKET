@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MarketMind</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header class="header">
+
+        <h1>📈 MarketMind</h1>
+
+        <p class="subtitle">
+            Multi-Agent Autonomous Investment & Trend Research System
+        </p>
+
+        <div class="search-bar">
+
+            <input
+                type="text"
+                id="company"
+                placeholder="Search Company (Tesla, Apple, Microsoft...)">
+
+            <button onclick="analyze()">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                Analyze
+
+            </button>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- METRIC CARDS -->
+
+    <section class="metrics">
+
+        <div class="metric-card">
+
+            <i class="fa-solid fa-dollar-sign"></i>
+
+            <h3>Current Price</h3>
+
+            <p id="price">$ --</p>
+
+        </div>
+
+        <div class="metric-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Day Change</h3>
+
+            <p id="change">--%</p>
+
+        </div>
+
+        <div class="metric-card">
+
+            <i class="fa-solid fa-building"></i>
+
+            <h3>Market Cap</h3>
+
+            <p id="marketcap">--</p>
+
+        </div>
+
+        <div class="metric-card">
+
+            <i class="fa-solid fa-bullseye"></i>
+
+            <h3>AI Confidence</h3>
+
+            <p id="confidence">--%</p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- DASHBOARD -->
+
+    <section class="dashboard">
+
+        <div class="panel">
+
+            <h2>🤖 Agent Progress</h2>
+
+            <div id="logs"></div>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>📊 Market Summary</h2>
+
+            <div id="summary"></div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- AI REPORT -->
+
+    <section class="report-panel">
+
+        <h2>🧠 AI Investment Brief</h2>
+
+        <div id="report"></div>
+
+    </section>
+
+
+
+    <!-- LOWER SECTION -->
+
+    <section class="bottom-grid">
+
+        <div class="panel">
+
+            <h2>📜 Recent Searches</h2>
+
+            <ul id="history"></ul>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>📈 Stock Trend</h2>
+
+            <div class="chart">
+
+                <canvas id="stockChart"></canvas>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>© 2026 MarketMind v3.0</p>
+
+        <p>AI Powered Investment Research Dashboard</p>
+
+    </footer>
+
+
+
+    <!-- JavaScript -->
+
+    <script src="../workflow/orchestrator.js"></script>
+
+    <script src="../services/market_api.js"></script>
+
+    <script src="../api/gemini_service.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
